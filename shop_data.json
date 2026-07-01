@@ -1,0 +1,56 @@
+{
+    "categories": {
+        "1": "！SnowWhite﹒🛒﹟ 𝐀𝐔𝐓𝐎 𝐏𝐔𝐑𝐂𝐇𝐀𝐒𝐄"
+    },
+    "products": {},
+    "role_categories": {
+        "1": "• 🛒VIP V.1 • SnowWhite X",
+        "2": "• 🔥 # VIP V.2 • SnowWhite X",
+        "3": "• 🚀 VIP V.3 • SnowWhite X",
+        "4": "• 🧧 • ซุปเปอร์สตาร์ !"
+    },
+    "roles": {
+        "1": {
+            "name": "• 🛒VIP V.1 • SnowWhite X",
+            "price": 35.0,
+            "role_id": "1468240126277849151",
+            "category": "1"
+        },
+        "2": {
+            "name": "• 🔥 # VIP V.2 • SnowWhite X",
+            "price": 55.0,
+            "role_id": "1501487535157805146",
+            "category": "2"
+        },
+        "3": {
+            "name": "• 🚀 VIP V.3 • SnowWhite X",
+            "price": 60.0,
+            "role_id": "1509520988943941743",
+            "category": "3"
+        },
+        "4": {
+            "name": "• 🧧 • ซุปเปอร์สตาร์ !",
+            "price": 75.0,
+            "role_id": "1468240175464190074",
+            "category": "4"
+        }
+    },
+    "orders": {
+        "1411320405213446249": [
+            {
+                "item_name": "ยศ VIP: • 🧧 • ซุปเปอร์สตาร์ !",
+                "price": 75.0,
+                "time": "28/06/2026 18:34:05",
+                "status": "ส่งของสำเร็จ",
+                "details": "ไอดีรหัสยศ: 1468240175464190074"
+            },
+            {
+                "item_name": "ยศ VIP: • 🧧 • ซุปเปอร์สตาร์ !",
+                "price": 75.0,
+                "time": "28/06/2026 18:34:09",
+                "status": "ส่งของสำเร็จ",
+                "details": "ไอดีรหัสยศ: 1468240175464190074"
+            }
+        ]
+    }
+}
